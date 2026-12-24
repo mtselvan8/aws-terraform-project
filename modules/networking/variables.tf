@@ -1,21 +1,21 @@
-# Networking modules
+# Networking Variables
 
 variable "environment" {
-    description = "Deployment environment"
-    type = string
+  description = "Deployment environment"
+  type        = string
 }
 
 variable "vpc_cidr" {
-    description = "VPC CIDR Block"
-    type = string
+  description = "VPC CIDR Block"
+  type        = string
 }
 
 variable "subnet_cidr" {
-    description = "Subnet CIDR block"
-    type = list(string)  
+  description = "Subnet CIDR block"
+  type        = list(string)
 }
 
 variable "availability_zone" {
-    description = "Availability Zone"
-    type = list(string)
+  description = "Availability Zone"
+  type        = list(string)
 }
