@@ -4,6 +4,8 @@
 *.tfstate.*
 crash.log
 crash.*.log
+*.tfplan
+.terraform/
 
 # Sensitive variables
 *.tfvars
