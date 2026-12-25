@@ -13,3 +13,6 @@ output "Public_ip" {
 output "s3_bucket_name" {
   value = aws_s3_bucket.artifacts.id
 }
+output "application_url" {
+  value = "http://${module.compute.ec2_ip}"
+}
